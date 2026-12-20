@@ -254,9 +254,11 @@ body {
 }
 
 .gallery-strip img {
-    width: 100%;
+    flex: 0 0 calc(100% / 7);
+    width: calc(100% / 7);
     height: 360px;
     object-fit: cover;
+    object-position: center;
 }
 
 @keyframes gallery-slide {
